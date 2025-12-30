@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Activity Tracker</title>
+  <!-- Link to external stylesheet for styling -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chart.js library from CDN (no longer used, but left here in case you wish to extend functionality) -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> -->
+</head>
+<body>
+  <div class="container">
+    <h1>Daily Activity Tracker</h1>
+    <!-- Date picker for selecting the day to track -->
+    <div class="date-picker">
+      <label for="date">Select Date:</label>
+      <input type="date" id="date" />
+    </div>
+    <!-- Container where activity cards will be dynamically inserted -->
+    <div id="activities" class="activities"></div>
+    <!-- Section to display a summary of the day's activities -->
+    <div id="summary" class="summary">
+      <h2>Activity Summary</h2>
+      <!-- Summary table will be dynamically populated here -->
+      <div id="summaryTable" class="summary-table"></div>
+    </div>
+    <!-- Controls for resetting daily values -->
+    <div class="controls">
+      <button id="resetButton">Reset Day</button>
+    </div>
+  </div>
+  <!-- Application logic -->
+  <script src="script.js"></script>
+</body>
+</html>

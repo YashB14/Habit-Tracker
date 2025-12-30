@@ -1,0 +1,191 @@
+/*
+ * Global CSS variables for easy theming. Adjust these values to
+ * quickly change the color scheme across the application.
+ */
+:root {
+  --primary-color: #4e79a7;
+  --primary-hover: #376690; /* slightly darker for hover state */
+  --danger-color: #e15759;
+  --danger-hover: #c14647;
+  --bg-color: #f5f5f5;
+  --card-bg: #ffffff;
+  --text-color: #333333;
+  --border-radius: 6px;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Basic element resets */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Central container for the tracker */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 4px var(--shadow-color);
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Styles for the date picker component */
+.date-picker {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.date-picker label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.date-picker input[type="date"] {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  font-size: 14px;
+}
+
+/* Container for the individual activity cards */
+.activities {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Card representing a single activity */
+.activity-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: var(--border-radius);
+  background-color: #fafafa;
+}
+
+.activity-name {
+  flex: 1;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.activity-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Buttons used to increment/decrement activity time */
+.activity-controls button {
+  border: none;
+  color: #ffffff;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  line-height: 0;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.activity-controls button:hover {
+  background-color: var(--primary-hover);
+}
+
+.activity-controls span.activity-value {
+  min-width: 60px;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* Summary section for the chart */
+.summary {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.summary h2 {
+  margin-bottom: 15px;
+}
+
+/* Controls section for the reset button */
+.controls {
+  margin-top: 25px;
+  text-align: center;
+}
+
+/* Reset button styling */
+#resetButton {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: var(--border-radius);
+  background-color: var(--danger-color);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+#resetButton:hover {
+  background-color: var(--danger-hover);
+}
+
+/* Styles for the summary table that displays activity distribution */
+.summary-table {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.summary-item {
+  margin-bottom: 12px;
+}
+
+.summary-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 18px;
+  background-color: #eaeaea;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.progress-bar-inner {
+  height: 100%;
+  border-radius: var(--border-radius);
+}
+
+/* Responsive design: adjust layout on small screens */
+@media (max-width: 600px) {
+  .activity-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .activity-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
